@@ -1,103 +1,56 @@
+"use client";
+import React from "react";
 import Image from "next/image";
 
-export default function Home() {
+export default function ParadiseIsland() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <main className="min-h-screen bg-gradient-to-br from-blue-200 via-pink-200 to-yellow-100 text-gray-800 overflow-x-hidden">
+      {/* Shining animated background */}
+      <div className="absolute inset-0 animate-pulse bg-gradient-to-r from-blue-100 via-pink-100 to-yellow-50 opacity-50"></div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* Navbar */}
+      <header className="relative z-10 flex justify-between items-center p-6 bg-white/40 backdrop-blur-md shadow-lg">
+        <h1 className="text-3xl font-bold text-pink-600 animate-pulse">Paradise Island</h1>
+        <nav className="space-x-6">
+          <a href="#home" className="hover:text-pink-500 font-semibold">Home</a>
+          <a href="#about" className="hover:text-blue-500 font-semibold">About</a>
+          <a href="#contact" className="hover:text-yellow-500 font-semibold">Contact</a>
+        </nav>
+      </header>
+
+      {/* Home Section */}
+      <section id="home" className="relative z-10 text-center py-20">
+        <h2 className="text-5xl font-extrabold text-pink-600 drop-shadow-md">Welcome to Paradise</h2>
+        <p className="mt-4 text-lg text-gray-700">
+          Feel the calm breeze and beauty of endless shores.
+        </p>
+        <div className="mt-8 flex justify-center gap-6 flex-wrap">
+          <Image src="/isl1.jpg" alt="Beach" width={300} height={200} className="rounded-2xl shadow-lg" />
+          <Image src="/isl2.jpg" alt="Sunset" width={300} height={200} className="rounded-2xl shadow-lg" />
+          <Image src="/isl3.jpg" alt="Palm Trees" width={300} height={200} className="rounded-2xl shadow-lg" />
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="relative z-10 py-20 text-center bg-white/50 backdrop-blur-md mt-10 shadow-inner">
+        <h2 className="text-4xl font-bold text-blue-600 mb-4">About Paradise</h2>
+        <p className="max-w-3xl mx-auto text-gray-700 text-lg">
+          Paradise Island is a dream destination filled with crystal-clear waters, golden sands, 
+          and beautiful sunsets. It’s the perfect escape for peace and joy. 
+        </p>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="relative z-10 py-20 text-center">
+        <h2 className="text-4xl font-bold text-yellow-600 mb-4">Contact Us</h2>
+        <p className="text-gray-700 text-lg">For bookings or more information, reach out to us at:</p>
+        <p className="mt-2 text-pink-600 font-semibold">Samra Manak</p>
+        <p className="text-gray-800">📞 </p>
+      </section>
+
+      <footer className="text-center py-6 bg-white/40 backdrop-blur-md text-sm text-gray-600">
+        © 2025 Paradise Island | Designed by Samra Manak
       </footer>
-    </div>
+    </main>
   );
 }
